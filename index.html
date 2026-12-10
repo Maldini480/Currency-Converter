@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Конвертер валют</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Конвертер валют</h1>
+  <p class="muted" id="date" style="margin:4px 0 24px">Сохранённый курс на 09.12.2026</p>
+
+  <div class="box">
+    <label class="muted" for="amount">Отдаю</label>
+    <div class="row">
+      <input id="amount" type="number" min="0" value="100">
+      <img class="flag" id="from-flag" alt="">
+      <select id="from" aria-label="Из какой валюты"></select>
+    </div>
+  </div>
+  <button id="swap" aria-label="Поменять валюты местами">⇅</button>
+  <div class="box">
+    <label class="muted" for="result">Получаю</label>
+    <div class="row">
+      <input id="result" readonly>
+      <img class="flag" id="to-flag" alt="">
+      <select id="to" aria-label="В какую валюту"></select>
+    </div>
+  </div>
+
+  <p id="rate"></p>
+  <div class="chips">
+    <button>10</button><button>100</button><button>500</button><button>1000</button>
+  </div>
+  <p class="muted" style="margin:24px 0 8px">Сразу во всех валютах</p>
+  <ul id="all"></ul>
+  <footer><a href="https://www.exchangerate-api.com">Rates By Exchange Rate API</a></footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
